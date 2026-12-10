@@ -4,6 +4,8 @@
 
 My personal career site: a FastAPI app that shows my profile, experience, education, skills, and projects, and a downloadable résumé PDF, all read from a database when the page is requested. A small authenticated admin API edits the content. It started in Codespaces in September 2026, ran on an Azure Ubuntu VM with nginx, systemd, and SQLite, then on Railway with PostgreSQL from 2026-10-11, and since 2026-11-09 runs on AWS: an EC2 instance with nginx and systemd, and an RDS PostgreSQL database. Email for the domain goes through Zoho Mail, and visits are measured with Google Analytics 4 after the visitor consents.
 
+**Blog** (added 2026-12-10): posts are Markdown files in [`content/blog/`](content/blog/), served at `/blog` and `/blog/<file name>`. Each starts with a `title`, `date` and `summary` front-matter block (see [`app/blog.py`](app/blog.py)); images go in `app/static/blog/`. To publish, commit the file and deploy. No database change is needed.
+
 The Project 1 evidence is indexed in [`docs/project-1-submission.md`](docs/project-1-submission.md).
 
 **Contents**

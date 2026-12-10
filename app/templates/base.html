@@ -104,6 +104,11 @@
     .prose li + li { margin-top: .5rem; }
     .prose li::marker { color: var(--accent); }
     .prose code { font-size: .9em; background: var(--wash); padding: .05em .3em; border-radius: 3px; }
+    .post-body > * + * { margin-top: 1rem; }
+    .post-body h2 { margin-top: 2.5rem; }
+    .post-body img { display: block; max-width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 6px; }
+    .post-body blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid var(--accent); color: var(--muted); }
+    .post-body pre { overflow-x: auto; background: var(--wash); padding: .75rem 1rem; border-radius: 6px; }
     .todo { display: block; background: #fff3c4; color: var(--ink); border-left: 3px solid #b45309; padding: .5rem .75rem; font-size: .9375rem; }
 
     .site-footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: .9375rem; color: var(--muted); }
@@ -139,6 +144,7 @@
     <li><a href="{{ home }}#education"{% if section == "education" %} aria-current="page"{% endif %}>Education</a></li>
     <li><a href="{{ home }}#skills"{% if section == "skills" %} aria-current="page"{% endif %}>Skills</a></li>
     <li><a href="{{ home }}#contact"{% if section == "contact" %} aria-current="page"{% endif %}>Contact</a></li>
+    <li><a href="/blog"{% if section in ("blog", "post") %} aria-current="page"{% endif %}>Blog</a></li>
   </ul></nav>
 </div></header>
 <main id="main" tabindex="-1">

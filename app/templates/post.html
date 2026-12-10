@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}{{ post.title }} · {{ content.profile.full_name }}{% endblock %}
+{% block description %}{{ post.summary }}{% endblock %}
+{% block body %}
+<article class="page"><div class="wrap prose">
+  <p class="back"><a href="/blog">All posts</a></p>
+  <header>
+    <h1 class="page-title">{{ post.title }}</h1>
+    <p class="where">{{ content.profile.full_name }} · <time datetime="{{ post.date.isoformat() }}">{{ post.date.strftime("%B") }} {{ post.date.day }}, {{ post.date.year }}</time></p>
+  </header>
+  <div class="post-body">{{ post.html|safe }}</div>
+</div></article>
+{% endblock %}

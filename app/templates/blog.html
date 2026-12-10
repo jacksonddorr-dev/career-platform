@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% macro longdate(d) %}<time datetime="{{ d.isoformat() }}">{{ d.strftime("%B") }} {{ d.day }}, {{ d.year }}</time>{% endmacro %}
+{% block title %}Blog · {{ content.profile.full_name }}{% endblock %}
+{% block description %}Write-ups by {{ content.profile.full_name }} on the data and AI projects behind this portfolio.{% endblock %}
+{% block body %}
+<div class="page"><div class="wrap">
+  <h1 class="page-title">Blog</h1>
+  <ol class="entries">
+  {% for post in posts %}
+    <li class="entry">
+      <p class="when">{{ longdate(post.date) }}</p>
+      <div>
+        <h2><a href="/blog/{{ post.slug }}">{{ post.title }}</a></h2>
+        <p class="summary">{{ post.summary }}</p>
+      </div>
+    </li>
+  {% else %}
+    <li class="empty">No posts yet.</li>
+  {% endfor %}
+  </ol>
+</div></div>
+{% endblock %}
