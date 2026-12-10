@@ -226,3 +226,6 @@ data/public-profile.json
 # Local tool caches
 .cloudflare/
 .impeccable/
+
+# Personal file kept locally, not published
+alembic/Current_resume.pdf
