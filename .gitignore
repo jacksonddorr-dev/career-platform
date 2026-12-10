@@ -222,3 +222,7 @@ __marimo__/
 
 # Runtime snapshot of published content, written at boot and on each good page load
 data/public-profile.json
+
+# Local tool caches
+.cloudflare/
+.impeccable/
